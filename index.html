@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethan Yip - Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Parallax Background -->
+    <div class="parallax-bg"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">EY</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#philosophy" class="nav-link">Philosophy</a></li>
+                <li><a href="#academic" class="nav-link">Academic</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Welcome Introduction Page -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">hi there! i'm</span>
+                        <span class="title-name">ethan yip</span>
+                    </h1>
+                    <p class="hero-subtitle">product engineer & technology leader</p>
+                    <p class="hero-description">
+                        Empowering others via raw authenticity. <br></br>
+                        Co-founder of CRDO, Founding partner at constellation technologies, 
+                        and passionate about building communities, mentoring, and turning ideas into reality. 
+                        always down to chat about startups, tech, and making things happen.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        <a href="#projects" class="btn btn-secondary">View My Work</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://media.licdn.com/dms/image/v2/D4E03AQGlNzxYb3438Q/profile-displayphoto-scale_200_200/B4EZhKFCJ7HgAY-/0/1753589491507?e=1759363200&v=beta&t=d8kYCCK76d5PQZh5Ba0NWQpT7vxA7VQfiUysghgMNS8" 
+                         alt="Ethan Yip - Software Engineer & Technology Leader" 
+                         class="profile-photo">
+                </div>
+            </div>
+
+        </div>
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+                <div class="shape shape-6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Tiling Projects Screen -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p style="text-align: center; color: #cccccc; margin-bottom: 40px; font-size: 1.1rem;">
+                Built and tinkered with a bunch of projects - from fitness platforms to startup accelerators
+            </p>
+            
+            <!-- Key Projects Highlight -->
+            <div class="key-projects-highlight">
+                <div class="project-name">Constellation</div>
+                <div class="project-name">CRDO</div>
+                <div class="project-name">Nova</div>
+                <div class="project-name">Ultra</div>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-category="startup">
+                    <div class="project-image">
+                        <div class="project-gallery">
+                                                         <img src="https://media.licdn.com/dms/image/v2/D4E22AQHlJyZ4TtlEig/feedshare-shrink_800/B4EZians9RGwAk-/0/1754940756574?e=1759363200&v=beta&t=RnYJXHH5xT7gSQKufAUlOdvy9yjulJ5H2PpoZIyD7zM" 
+                                  alt="CRDO Fitness Platform" 
+                                  class="gallery-thumbnail"
+                                  data-gallery="crdo">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-images"></i>
+                                <span>Click to view gallery</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>CRDO</h3>
+                        <p>Co-founded fitness platform growing 200% monthly users, doubled customer LTV. Operations across Dallas, NY, Hong Kong, Seattle, San Diego & LA.</p>
+                        <div class="project-tags">
+                            <span>SwiftUI</span>
+                            <span>Flutter</span>
+                            <span>Supabase</span>
+                            <span>Strategy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="software">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Constellation Technologies</h3>
+                        <p>Founding Partner leading Nova Accelerator. Helped startups secure $130k+ funding, boosted productivity by 30%, built community of 30+ PMs and VCs.</p>
+                        <div class="project-tags">
+                            <span>Venture Capital</span>
+                            <span>Strategy</span>
+                            <span>Community</span>
+                            <span>Leadership</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="leadership">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>RPS Middle School and Lower School Coding Club</h3>
+                        <p>Spent 3 years teaching 50+ kids to code, never stopped mentoring since. Lead Launchpad Chapter Manager fostering startup ecosystems at HTHS.</p>
+                        <div class="project-tags">
+                            <span>Teaching</span>
+                            <span>Mentoring</span>
+                            <span>Community</span>
+                            <span>Education</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="research">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Ultra (YC W24)</h3>
+                        <p>Venture & Research Fellowship at Y Combinator W24. Working on cutting-edge research and venture development in the tech space.</p>
+                        <div class="project-tags">
+                            <span>YC W24</span>
+                            <span>Research</span>
+                            <span>Venture</span>
+                            <span>Fellowship</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="community">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Star Hacks Alliance</h3>
+                        <p>Founded international hackathon alliance, built international rating system algorithm, operated logistics for major hackathons like HappyHacks.</p>
+                        <div class="project-tags">
+                            <span>Hackathons</span>
+                            <span>Algorithm</span>
+                            <span>Logistics</span>
+                            <span>Community</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Philosophy for Leadership and LinkedIn Recommendations -->
+    <section id="philosophy" class="philosophy-section">
+        <div class="container">
+            <h2 class="section-title">Leadership Philosophy</h2>
+            <p style="text-align: center; color: #64748b; margin-bottom: 40px; font-size: 1.1rem;">
+                Empowering others via raw authenticity | Building communities | Turning ideas into reality
+            </p>
+            <div class="philosophy-content">
+                <div class="philosophy-text">
+                    <h3>My Approach to Leadership</h3>
+                    <p>
+                        I believe in empowering others through raw authenticity, strategic thinking, and building genuine communities. 
+                        Leadership is about turning ideas into reality, mentoring others to grow, and creating environments where innovation thrives.
+                    </p>
+                    <div class="leadership-principles">
+                        <div class="principle">
+                            <i class="fas fa-lightbulb"></i>
+                            <h4>Authenticity</h4>
+                            <p>Leading with raw authenticity and genuine connection</p>
+                        </div>
+                        <div class="principle">
+                            <i class="fas fa-rocket"></i>
+                            <h4>Execution</h4>
+                            <p>Turning ideas into reality through strategic action</p>
+                        </div>
+                        <div class="principle">
+                            <i class="fas fa-users"></i>
+                            <h4>Community</h4>
+                            <p>Building and nurturing authentic communities</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="recommendations">
+                    <h3>LinkedIn Recommendations</h3>
+                    <div class="recommendation-cards">
+                        <div class="recommendation-card">
+                            <div class="recommendation-header">
+                                <div class="recommender-avatar">
+                                    <i class="fas fa-user-circle"></i>
+                                </div>
+                                <div class="recommender-info">
+                                    <h4>Sudha Reddy</h4>
+                                    <p>AI Product Visionary | LaunchX Mentor</p>
+                                </div>
+                            </div>
+                            <p class="recommendation-text">
+                                "Ethan's unshakable resilience and willingness to learn is rare. His energy, skills, and commitment to making things happen uplifts entire teams."
+                            </p>
+                        </div>
+                        <div class="recommendation-card">
+                            <div class="recommendation-header">
+                                <div class="recommender-avatar">
+                                    <i class="fas fa-user-circle"></i>
+                                </div>
+                                <div class="recommender-info">
+                                    <h4>Shaan Yu</h4>
+                                    <p>Student Developer | Co-founder</p>
+                                </div>
+                            </div>
+                            <p class="recommendation-text">
+                                "Ethan excels at building strong teams and fostering collaboration. His strategic vision and operational expertise drive organizational success."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Academic Portfolio -->
+    <section id="academic" class="academic-section">
+        <div class="container">
+            <h2 class="section-title">Academic Portfolio</h2>
+            <p style="text-align: center; color: #cccccc; margin-bottom: 40px; font-size: 1.1rem;">
+                High school student with startup experience | YC W24 | Teaching 50+ kids to code
+            </p>
+            <div class="academic-grid">
+                <!-- Education Module - Full Width -->
+                <div class="academic-module education-module">
+                    <div class="module-header">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Education</h3>
+                    </div>
+                     <div class="module-content">
+                         <div class="academic-item">
+                             <h4>High Technology High School</h4>
+                             <p>High School Diploma, Engineering / Business</p>
+                             <div class="academic-details">
+                                 <p>#1 STEM High School in the U.S. (2011-2025) - U.S. News and World Report</p>
+                                 <p>4.0 GPA | Grade 10 | Finding intersection of Engineering, Business and Technology</p>
+                                 <div class="academic-activities">
+                                     <span>Finance Club</span>
+                                     <span>Student Government</span>
+                                     <span>Debate</span>
+                                     <span>Research</span>
+                                 </div>
+                             </div>
+                         </div>
+                         <div class="academic-item">
+                             <h4>Online Learning & Programs</h4>
+                             <p>Comprehensive Digital Education & Specialized Programs</p>
+                             <div class="academic-details">
+                                 <p><strong>edX:</strong> Wharton Business Strategy, Harvard Justice & CS50, MIT Computer Science, Stanford Machine Learning, Berkeley Data Structures</p>
+                                 <p><strong>Johns Hopkins CTY:</strong> Game Theory, STEM Writing, Advanced Mathematics, Research Methods, Computer Science</p>
+                                 <p><strong>LaunchX Entrepreneurship:</strong> UC Berkeley Startup Strategy, Business Model Development, Venture Capital, Product Management</p>
+                                 <p><strong>Rutgers Prep:</strong> 4.3 GPA, Academic Honors, Advanced Math/Science, Programming, Business</p>
+                                 <p><strong>Additional Platforms:</strong> Coursera Finance, Udemy Web Development, Codecademy Programming, Khan Academy STEM, LinkedIn Learning</p>
+                             </div>
+                         </div>
+                         
+                         <div class="academic-item">
+                             <h4>Technical Skills</h4>
+                             <div class="skills-grid">
+                                 <div class="skill-category">
+                                     <h4>Programming</h4>
+                                     <div class="skill-tags">
+                                         <span>JavaScript</span>
+                                         <span>Python</span>
+                                         <span>Swift</span>
+                                         <span>C++</span>
+                                     </div>
+                                 </div>
+                                 <div class="skill-category">
+                                     <h4>Frameworks</h4>
+                                     <div class="skill-tags">
+                                         <span>React</span>
+                                         <span>Flutter</span>
+                                         <span>SwiftUI</span>
+                                     </div>
+                                 </div>
+                                 <div class="skill-category">
+                                     <h4>Backend</h4>
+                                     <div class="skill-tags">
+                                         <span>Supabase</span>
+                                         <span>Firebase</span>
+                                         <span>MongoDB</span>
+                                     </div>
+                                 </div>
+                                 <div class="skill-category">
+                                     <h4>Business</h4>
+                                     <div class="skill-tags">
+                                         <span>Strategy</span>
+                                         <span>Finance</span>
+                                         <span>Economics</span>
+                                         <span>Research</span>
+                                     </div>
+                                 </div>
+                             </div>
+                         </div>
+                     </div>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Contact Me, CTA and Newsletter -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p style="text-align: center; color: #64748b; margin-bottom: 40px; font-size: 1.1rem;">
+                Always down to chat — LinkedIn DM's open! Let's talk startups, tech, and making things happen.
+            </p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always down to chat about startups, tech, mentoring, and making things happen. Always open to new opportunities, collaborations, and interesting conversations.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="https://www.linkedin.com/in/yip-ethan/" target="_blank">LinkedIn Profile</a>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:ethan@constellationtech.org">ethan@constellationtech.org</a>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:ethan@crdo.fitness">ethan@crdo.fitness</a>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:ethanyip28@gmail.com">ethanyip28@gmail.com</a>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New Jersey, United States</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="newsletter-signup">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to my newsletter for insights on startups, tech, community building, and turning ideas into reality.</p>
+                    
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                    </form>
+                    
+                    <div class="newsletter-benefits">
+                        <div class="benefit">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Startup insights</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-rocket"></i>
+                            <span>Tech trends</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-users"></i>
+                            <span>Community building</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">EY</div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#philosophy">Philosophy</a>
+                    <a href="#academic">Academic</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/yip-ethan/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ethan Yip. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Photo Gallery Modal -->
+    <div id="galleryModal" class="gallery-modal">
+        <div class="gallery-modal-content">
+            <span class="gallery-close">&times;</span>
+            <div class="gallery-container">
+                <div class="gallery-main">
+                    <img id="galleryMainImage" src="" alt="Gallery Image">
+                </div>
+                <div class="gallery-thumbnails">
+                    <div class="gallery-nav">
+                        <button class="gallery-prev" id="galleryPrev">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="gallery-next" id="galleryNext">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <div class="gallery-thumbs" id="galleryThumbs"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
